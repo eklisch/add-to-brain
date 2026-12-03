@@ -162,7 +162,7 @@
       meldung(antwort ? 'Danke! Dein Vorschlag ist angekommen. Du bekommst eine Antwort per E-Mail.' : 'Danke! Dein Vorschlag ist angekommen.', 'ok');
       setTimeout(schliessen, 2500);
     } catch (e) {
-      meldung('Das Senden hat leider nicht geklappt (' + e.message + '). Probier es später noch einmal oder schreib an add-to-brain@web.de.', 'fehler');
+      meldung('Das Senden hat leider nicht geklappt (' + e.message + '). Probier es später noch einmal oder schreib an hallo@thegrrrlsclub.de.', 'fehler');
     } finally { k.disabled = false; }
   });
 
